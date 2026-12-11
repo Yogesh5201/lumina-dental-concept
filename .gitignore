@@ -39,3 +39,18 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Added hygiene rules
+.env.*
+!.env.example
+*.db
+*.sqlite*
+*.zip
+.gradle/
+local.properties
+.idea/
+.kotlin/
+dist/
+__pycache__/
+venv/
+.venv/
